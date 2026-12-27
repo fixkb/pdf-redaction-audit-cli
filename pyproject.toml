@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-redaction-audit-cli"
+version = "1.0.0"
+description = "Zero-dependency local forensic CLI to audit PDFs for fake black-box overlay redactions, hidden /Info & XMP metadata, %%EOF incremental-save history leaks, and unredacted PII."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "LocalFirst Labs", email = "support@scrubpdfapp.com" }
+]
+keywords = [
+  "pdf",
+  "redaction",
+  "privacy",
+  "metadata",
+  "pii",
+  "security",
+  "infosec",
+  "llm-privacy",
+  "xmp"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Legal Industry",
+  "Intended Audience :: Information Technology",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Office/Business"
+]
+
+[project.urls]
+Homepage = "https://scrubpdfapp.com"
+Documentation = "https://scrubpdfapp.com/guides/mac-preview-black-box-redaction-leak"
+"Web Pixel-Burn Redactor" = "https://scrubpdfapp.com"
+
+[project.scripts]
+pdf-redaction-audit = "pdf_audit:main"
+
+[tool.setuptools]
+py-modules = ["pdf_audit"]
