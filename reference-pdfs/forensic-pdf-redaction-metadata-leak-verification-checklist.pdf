@@ -1,0 +1,553 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Lang (en) >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> /Contents 4 0 R /Annots [8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R] >>
+endobj
+4 0 obj
+<< /Length 9158 >>
+stream
+q
+0.80 w
+0.110 0.110 0.120 rg
+28.00 706.00 556.00 66.00 re f
+Q
+q
+0.80 w
+0.110 0.110 0.120 rg
+28.00 706.00 5.00 66.00 re f
+Q
+BT
+/F2 7.60 Tf
+0.550 0.880 0.980 rg
+1 0 0 1 41.00 756.00 Tm
+(FORENSIC DOCUMENT PRIVACY CHECKLIST  |  LEGAL, HR, JOURNALISM & AI PROMPTS) Tj
+ET
+BT
+/F2 11.40 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 41.00 742.00 Tm
+(Forensic PDF Redaction & Metadata Leak Verification Checklist \(Zero-) Tj
+ET
+BT
+/F2 11.40 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 41.00 728.50 Tm
+(Upload\)) Tj
+ET
+q
+0.80 w
+0.110 0.110 0.120 rg
+478.00 750.00 96.00 15.00 re f
+Q
+BT
+/F2 7.80 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 486.00 754.30 Tm
+(scrubpdfapp.com ->) Tj
+ET
+BT
+/F1 8.40 Tf
+0.220 0.270 0.340 rg
+1 0 0 1 30.00 693.00 Tm
+(Pre-release forensic verification checklist before emailing court exhibits, W-2/bank statements,) Tj
+ET
+BT
+/F1 8.40 Tf
+0.220 0.270 0.340 rg
+1 0 0 1 30.00 682.50 Tm
+(medical records, or uploading client contracts to ChatGPT & Claude.) Tj
+ET
+q
+0.70 w
+0.910 0.940 0.970 rg
+0.740 0.800 0.860 RG
+28.00 650.00 556.00 18.00 re B
+Q
+BT
+/F2 8.10 Tf
+0.070 0.120 0.180 rg
+1 0 0 1 33.00 655.80 Tm
+(PDF Privacy Failure Mode) Tj
+ET
+BT
+/F2 8.10 Tf
+0.070 0.120 0.180 rg
+1 0 0 1 161.00 655.80 Tm
+(Why Standard Tools Leak Secrets) Tj
+ET
+BT
+/F2 8.10 Tf
+0.070 0.120 0.180 rg
+1 0 0 1 375.00 655.80 Tm
+(Mandatory Verification Gate) Tj
+ET
+q
+0.55 w
+0.985 0.990 0.995 rg
+0.820 0.860 0.900 RG
+28.00 604.80 556.00 45.20 re B
+Q
+q 0.50 w 0.82 0.86 0.90 RG 156.00 604.80 m 156.00 650.00 l S Q
+q 0.50 w 0.82 0.86 0.90 RG 370.00 604.80 m 370.00 650.00 l S Q
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 639.50 Tm
+(1. Fake Black-Box) Tj
+ET
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 630.20 Tm
+(Annotations \(Mac) Tj
+ET
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 620.90 Tm
+(Preview Bug\)) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 639.50 Tm
+(Drawing a black /Subtype /Square) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 630.20 Tm
+(rectangle covers pixels visually while) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 620.90 Tm
+(leaving raw UTF-8/WinAnsi SSN & account) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 611.60 Tm
+(text underneath.) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 639.50 Tm
+(Test 1 \(Select-All Copy\): Press) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 630.20 Tm
+(Ctrl/Cmd+A -> Ctrl/Cmd+C on the output) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 620.90 Tm
+(PDF and paste into Notepad; 0 secret) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 611.60 Tm
+(chars may appear.) Tj
+ET
+q
+0.55 w
+1.000 1.000 1.000 rg
+0.820 0.860 0.900 RG
+28.00 559.60 556.00 45.20 re B
+Q
+q 0.50 w 0.82 0.86 0.90 RG 156.00 559.60 m 156.00 604.80 l S Q
+q 0.50 w 0.82 0.86 0.90 RG 370.00 559.60 m 370.00 604.80 l S Q
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 594.30 Tm
+(2. Surviving Text) Tj
+ET
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 585.00 Tm
+(Operators \(BT..ET) Tj
+ET
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 575.70 Tm
+(Streams\)) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 594.30 Tm
+(Partial stream edits or CSS-style masks) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 585.00 Tm
+(can leave hidden or off-canvas glyph) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 575.70 Tm
+(coordinates readable by pdftotext /) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 566.40 Tm
+(Python.) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 594.30 Tm
+(Test 2 \(2.0x Pixel-Burn\): Rasterize) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 585.00 Tm
+(redacted pages at 2.0x Retina into flat) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 575.70 Tm
+(RGB pixels \(#000000 burn\) with 0 text) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 566.40 Tm
+(streams.) Tj
+ET
+q
+0.55 w
+0.985 0.990 0.995 rg
+0.820 0.860 0.900 RG
+28.00 514.40 556.00 45.20 re B
+Q
+q 0.50 w 0.82 0.86 0.90 RG 156.00 514.40 m 156.00 559.60 l S Q
+q 0.50 w 0.82 0.86 0.90 RG 370.00 514.40 m 370.00 559.60 l S Q
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 549.10 Tm
+(3. Hidden /Info & XMP) Tj
+ET
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 539.80 Tm
+(XML Document Metadata) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 549.10 Tm
+(Word, Acrobat, and macOS Quartz embed) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 539.80 Tm
+(real author names, company servers, file) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 530.50 Tm
+(paths, and edit timestamps in /Info &) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 521.20 Tm
+(/Metadata.) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 549.10 Tm
+(Inspect Document Properties + raw bytes) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 539.80 Tm
+(for /Author, /Creator, /Title, and) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 530.50 Tm
+(<x:xmpmeta>; rebuild a fresh clean PDF) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 521.20 Tm
+(container.) Tj
+ET
+q
+0.55 w
+1.000 1.000 1.000 rg
+0.820 0.860 0.900 RG
+28.00 478.50 556.00 35.90 re B
+Q
+q 0.50 w 0.82 0.86 0.90 RG 156.00 478.50 m 156.00 514.40 l S Q
+q 0.50 w 0.82 0.86 0.90 RG 370.00 478.50 m 370.00 514.40 l S Q
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 503.90 Tm
+(4. Incremental Save) Tj
+ET
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 494.60 Tm
+(Revisions \(Multiple) Tj
+ET
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 485.30 Tm
+(%%EOF\)) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 503.90 Tm
+(Appending edits to an existing PDF leaves) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 494.60 Tm
+(earlier unredacted page objects intact) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 485.30 Tm
+(before prior %%EOF markers.) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 503.90 Tm
+(Test 3 \(Byte Scan\): Confirm the exported) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 494.60 Tm
+(PDF contains a single clean %%EOF trailer) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 485.30 Tm
+(with zero prior object generations.) Tj
+ET
+q
+0.55 w
+0.985 0.990 0.995 rg
+0.820 0.860 0.900 RG
+28.00 433.30 556.00 45.20 re B
+Q
+q 0.50 w 0.82 0.86 0.90 RG 156.00 433.30 m 156.00 478.50 l S Q
+q 0.50 w 0.82 0.86 0.90 RG 370.00 433.30 m 370.00 478.50 l S Q
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 468.00 Tm
+(5. Cloud Redactor & AI) Tj
+ET
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 458.70 Tm
+(Chatbot Server Uploads) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 468.00 Tm
+(Uploading unredacted W-2s, NDAs, or) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 458.70 Tm
+(medical PDFs to free cloud PDF portals or) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 449.40 Tm
+(LLM chats transmits raw PII off your) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 440.10 Tm
+(machine.) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 468.00 Tm
+(Sanitize locally in browser RAM first:) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 458.70 Tm
+(replace names/SSNs with reversible tokens) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 449.40 Tm
+(\([CLIENT_A], [SSN_1]\) before prompting) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 440.10 Tm
+(AI.) Tj
+ET
+q
+1.00 w
+0.950 0.975 1.000 rg
+0.110 0.110 0.120 RG
+28.00 304.10 556.00 119.20 re B
+Q
+BT
+/F2 8.80 Tf
+0.050 0.120 0.200 rg
+1 0 0 1 38.00 408.80 Tm
+(Verify & Redact PDFs Locally in Your Browser \(0 Server Uploads\):) Tj
+ET
+BT
+/F2 7.85 Tf
+0.010 0.340 0.680 rg
+1 0 0 1 40.00 394.80 Tm
+(1. Offline 2.0x Retina Pixel-Burn PDF Redactor & PII Scrubber  ->  scrubpdfapp.com/) Tj
+ET
+q 0.45 w 0.01 0.34 0.68 RG 40.00 393.20 m 384.45 393.20 l S Q
+BT
+/F2 7.85 Tf
+0.010 0.340 0.680 rg
+1 0 0 1 40.00 379.60 Tm
+(2. 3 Free Tests to Check If a PDF Redaction Actually Worked  ->  scrubpdfapp.com/guides/how-to-check-if...) Tj
+ET
+q 0.45 w 0.01 0.34 0.68 RG 40.00 378.00 m 479.90 378.00 l S Q
+BT
+/F2 7.85 Tf
+0.010 0.340 0.680 rg
+1 0 0 1 40.00 364.40 Tm
+(3. Why Mac Preview Black Boxes Leak SSNs \(Technical Teardown\)  ->  scrubpdfapp.com/guides/mac-preview-b...) Tj
+ET
+q 0.45 w 0.01 0.34 0.68 RG 40.00 362.80 m 479.90 362.80 l S Q
+BT
+/F2 7.85 Tf
+0.010 0.340 0.680 rg
+1 0 0 1 40.00 349.20 Tm
+(4. Strip Hidden PDF /Info, XMP Metadata & %%EOF Revisions Offline  ->  scrubpdfapp.com/remove-pdf-metad...) Tj
+ET
+q 0.45 w 0.01 0.34 0.68 RG 40.00 347.60 m 479.90 347.60 l S Q
+BT
+/F2 7.85 Tf
+0.010 0.340 0.680 rg
+1 0 0 1 40.00 334.00 Tm
+(5. Local Browser PII Tokenizer Before Uploading Contracts to ChatGPT/Claude  ->  scrubpdfapp.com/saniti...) Tj
+ET
+q 0.45 w 0.01 0.34 0.68 RG 40.00 332.40 m 479.90 332.40 l S Q
+BT
+/F2 7.85 Tf
+0.010 0.340 0.680 rg
+1 0 0 1 40.00 318.80 Tm
+(6. Offline W-2, 1099 & Bank Statement Redactor for Lease/Loan Apps  ->  scrubpdfapp.com/redact-w2-tax-form) Tj
+ET
+q 0.45 w 0.01 0.34 0.68 RG 40.00 317.20 m 479.90 317.20 l S Q
+BT
+/F1 7.20 Tf
+0.380 0.440 0.520 rg
+1 0 0 1 30.00 24.00 Tm
+(ScrubPDF \(https://scrubpdfapp.com\) - Public Educational Checklist. ScrubPDF NEVER injects links or watermarks into user files.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [478.00 750.00 574.00 765.00] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://scrubpdfapp.com/) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [38.00 391.80 574.00 404.30] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://scrubpdfapp.com/) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [38.00 376.60 574.00 389.10] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://scrubpdfapp.com/guides/how-to-check-if-pdf-redaction-worked) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [38.00 361.40 574.00 373.90] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://scrubpdfapp.com/guides/mac-preview-black-box-redaction-leak) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [38.00 346.20 574.00 358.70] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://scrubpdfapp.com/remove-pdf-metadata-mac-ios) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [38.00 331.00 574.00 343.50] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://scrubpdfapp.com/sanitize-pdf-for-chatgpt) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [38.00 315.80 574.00 328.30] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://scrubpdfapp.com/redact-w2-tax-form) >> >>
+endobj
+15 0 obj
+<< /Title (Forensic PDF Redaction & Metadata Leak Verification Checklist \(Zero-Upload\)) /Subject (1-page security checklist for lawyers, journalists, HR teams, and renters explaining the 4 hidden PDF PII leak vectors \(vector black-box overlays, /Info & XMP metadata, %%EOF incremental save revisions, and LLM prompt uploads\) and 3 free verification tests.) /Keywords (PDF redaction checklist PDF, verify PDF redaction worked, Mac Preview black box redaction leak, strip PDF metadata XMP %%EOF, sanitize PDF before ChatGPT) /Author (ScrubPDF Privacy Engineering \(scrubpdfapp.com\)) /Creator (ScrubPDF Reference Engine) /Producer (ScrubPDF Vector PDF 1.4) /CreationDate (D:20261231000000Z) /ModDate (D:20261231000000Z) >>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000075 00000 n 
+0000000132 00000 n 
+0000000335 00000 n 
+0000009544 00000 n 
+0000009641 00000 n 
+0000009743 00000 n 
+0000009838 00000 n 
+0000010002 00000 n 
+0000010165 00000 n 
+0000010372 00000 n 
+0000010579 00000 n 
+0000010770 00000 n 
+0000010958 00000 n 
+0000011140 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R /Info 15 0 R >>
+startxref
+11881
+%%EOF
